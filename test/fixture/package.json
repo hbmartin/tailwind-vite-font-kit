@@ -8,7 +8,7 @@
     "verify:preview": "node assert-preview.mjs"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "tailwind-vite-font-kit": "link:../..",
     "tailwindcss": "^4.3.3",
     "vite": "^8.3.5"
